@@ -580,7 +580,7 @@ F1-Score: 99.29%
 
 > **📌 Note:** This section analyzes the **final model's ROC curve** on the test set, showing the trade-off between True Positive Rate (TPR) and False Positive Rate (FPR) at different classification thresholds. This is different from the **TensorBoard AUC curves** shown earlier, which tracked how the AUC metric evolved during training over 74 epochs.
 
-![ROC Curve](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/phase4_balanced_training_v2/roc_curve.png)
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/phase4_balanced_training_v2/roc_curve.png)
 
 **Graph Location:** `docs/wiki_assets/phase4_balanced_training_v2/roc_curve.png`
 
@@ -628,7 +628,8 @@ Improvement: +6.66% over second-best (HNM)
 
 > **📌 Note:** This section shows the **final model's confusion matrix** on the test set, breaking down all predictions into True Positives, True Negatives, False Positives, and False Negatives. This provides detailed error analysis to understand where the model makes mistakes.
 
-![Confusion Matrix](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/phase4_balanced_training_v2/confusion_matrix.png)
+
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/phase4_balanced_training_v2/confusion_matrix.png)
 
 **Graph Location:** `docs/wiki_assets/phase4_balanced_training_v2/confusion_matrix.png`
 
@@ -730,7 +731,8 @@ Why This Is Acceptable:
 
 > **📌 Note:** This section shows the **final model's Precision-Recall curve** on the test set, illustrating the trade-off between precision and recall at different thresholds. This is different from the **TensorBoard Precision/Recall curves** shown earlier, which tracked how these metrics evolved during training over 74 epochs.
 
-![Precision-Recall Curve](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/phase4_balanced_training_v2/pr_curve.png)
+
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/phase4_balanced_training_v2/pr_curve.png)
 
 **Graph Location:** `docs/wiki_assets/phase4_balanced_training_v2/pr_curve.png`
 
@@ -764,7 +766,9 @@ Key Points:
 
 We performed a comprehensive threshold sweep from 0.00 to 1.00 (91 thresholds) to find the optimal operating point.
 
-![Threshold Analysis](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/phase4_threshold_sweep/threshold_analysis_v2.png)
+
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/phase4_threshold_sweep/threshold_analysis_v2.png)
+
 
 **Graph Location:** `docs/wiki_assets/phase4_threshold_sweep/threshold_analysis_v2.png`
 
