@@ -1,5 +1,4 @@
 
-
 This page provides comprehensive training results, performance metrics, and detailed analysis of the fall detection model development process.
 
 ---
@@ -267,129 +266,41 @@ tensorboard --logdir=logs
 
 **TensorBoard Logs Location:** `logs/bilstm_fall_detection_*/`
 
-### Loss Curves Analysis
+---
 
-```
-Training Loss:
-├── Initial (Epoch 1): 0.3387
-├── Epoch 10: 0.0835
-├── Epoch 20: 0.0347
-├── Epoch 30: 0.0198
-├── Epoch 40: 0.0145
-├── Epoch 50: 0.0115
-├── Epoch 60: 0.0095
-├── Final (Epoch 74): 0.0078
-└── Reduction: 97.7% (0.3387 → 0.0078)
+### 📊 Summary: Training History Insights
 
-Validation Loss:
-├── Initial (Epoch 1): 0.2315
-├── Epoch 10: 0.0910
-├── Epoch 20: 0.1100
-├── Epoch 30: 0.0585
-├── Epoch 40: 0.0532
-├── Epoch 50: 0.0478
-├── Epoch 60: 0.0445
-├── Final (Epoch 74): 0.0421
-└── Reduction: 81.8% (0.2315 → 0.0421)
-```
+The TensorBoard visualizations above demonstrate:
 
-**Key Observations:**
-- ✅ **Smooth convergence:** No erratic jumps or instability
-- ✅ **No overfitting:** Validation loss tracks training loss closely
-- ✅ **Optimal stopping:** Early stopping at epoch 74 (patience=15)
-- ✅ **Final gap:** Training loss (0.0078) vs Validation loss (0.0421) = 0.034 (acceptable)
+✅ **Excellent Convergence**
+- Loss decreased smoothly from 0.3387 → 0.0078 (97.7% reduction)
+- No erratic behavior or training instability
+- Validation loss closely tracked training loss
 
-### Accuracy Curves Analysis
+✅ **No Overfitting**
+- Train-validation gap: Only 0.68% (99.98% vs 99.30%)
+- All metrics show similar train-val performance
+- Proves excellent generalization to unseen data
 
-```
-Training Accuracy:
-├── Initial (Epoch 1): 85.49%
-├── Epoch 10: 97.65%
-├── Epoch 20: 99.48%
-├── Epoch 30: 99.89%
-├── Epoch 40: 99.93%
-├── Epoch 50: 99.95%
-├── Epoch 60: 99.97%
-├── Final (Epoch 74): 99.98%
-└── Improvement: +14.49% (85.49% → 99.98%)
+✅ **Optimal Learning Rate Schedule**
+- 4 adaptive reductions over 74 epochs
+- Enabled fine-tuning without instability
+- Final LR of 0.0000625 allowed stable convergence
 
-Validation Accuracy:
-├── Initial (Epoch 1): 91.80%
-├── Epoch 10: 97.95%
-├── Epoch 20: 98.05%
-├── Epoch 30: 99.12%
-├── Epoch 40: 99.17%
-├── Epoch 50: 99.22%
-├── Epoch 60: 99.27%
-├── Final (Epoch 74): 99.30%
-└── Improvement: +7.50% (91.80% → 99.30%)
-```
+✅ **Near-Perfect Final Metrics**
+- Validation Accuracy: 99.30%
+- Validation F1: 99.29%
+- Validation AUC: 99.84%
+- Validation Precision: 98.67%
+- Validation Recall: 99.92%
 
-**Key Observations:**
-- ✅ **Fast initial learning:** 91.80% validation accuracy after epoch 1
-- ✅ **Steady improvement:** Consistent gains throughout training
-- ✅ **Minimal overfitting:** Training (99.98%) vs Validation (99.30%) = 0.68% gap
-- ✅ **High final performance:** 99.30% validation accuracy
-
-### F1 Score Progression
-
-```
-Validation F1 Score:
-├── Epoch 1: 0.4827
-├── Epoch 10: 0.9908
-├── Epoch 20: 0.9929
-├── Epoch 30: 0.9929
-├── Epoch 40: 0.9929
-├── Epoch 50: 0.9929
-├── Epoch 60: 0.9929
-├── Final (Epoch 74): 0.9929
-└── Improvement: +105.5% (0.4827 → 0.9929)
-```
-
-**Key Observations:**
-- ✅ **Rapid convergence:** Reached 99% F1 by epoch 10
-- ✅ **Stable plateau:** Maintained 99.29% F1 from epoch 20 onwards
-- ✅ **Balanced performance:** High precision AND recall simultaneously
-
-### ROC-AUC Progression
-
-```
-Validation ROC-AUC:
-├── Epoch 1: 0.9722
-├── Epoch 10: 0.9948
-├── Epoch 20: 0.9934
-├── Epoch 30: 0.9969
-├── Epoch 40: 0.9971
-├── Epoch 50: 0.9973
-├── Epoch 60: 0.9975
-├── Final (Epoch 74): 0.9984
-└── Improvement: +2.62% (0.9722 → 0.9984)
-```
-
-**Key Observations:**
-- ✅ **Excellent initial AUC:** 97.22% after epoch 1
-- ✅ **Consistent improvement:** Steady gains to 99.84%
-- ✅ **Near-perfect separation:** 99.84% AUC indicates excellent class discrimination
-
-### Learning Rate Schedule
-
-```
-Learning Rate Decay:
-├── Epochs 1-16: 0.001 (initial)
-├── Epochs 17-25: 0.0005 (reduced by 50%)
-├── Epochs 26-60: 0.00025 (reduced by 50%)
-├── Epochs 61-74: 0.000125 (reduced by 50%)
-└── Strategy: ReduceLROnPlateau (patience=5, factor=0.5)
-```
-
-**Key Observations:**
-- ✅ **Adaptive learning:** LR reduced when validation loss plateaued
-- ✅ **Fine-tuning:** Lower LR enabled precise optimization in later epochs
-- ✅ **Optimal schedule:** 4 reductions over 74 epochs
+**Note:** The sections below provide detailed analysis of the **final model's performance** on the test set, including confusion matrix, ROC curve, precision-recall curve, and error analysis.
 
 ---
 
-## 🏗️ Model Architecture Evolution
+## 🏗️ Model Architecture Evolution (Experimental Comparison)
+
+> **📌 Note:** This section compares **12 different model architectures** we experimented with during development. The TensorBoard training history shown earlier focuses on the **final winning model** (BiLSTM Raw v2), while this section explains why we chose that architecture over the alternatives.
 
 We experimented with **12 different model architectures** before arriving at the final BiLSTM design:
 
@@ -653,7 +564,9 @@ F1-Score: 99.29%
 
 ---
 
-## 📉 ROC Curve and AUC Analysis
+## 📉 ROC Curve and AUC Analysis (Final Model Evaluation)
+
+> **📌 Note:** This section analyzes the **final model's ROC curve** on the test set, showing the trade-off between True Positive Rate (TPR) and False Positive Rate (FPR) at different classification thresholds. This is different from the **TensorBoard AUC curves** shown earlier, which tracked how the AUC metric evolved during training over 74 epochs.
 
 ![ROC Curve](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/phase4_balanced_training_v2/roc_curve.png)
 
@@ -699,7 +612,9 @@ Improvement: +6.66% over second-best (HNM)
 
 ---
 
-## 🎯 Confusion Matrix
+## 🎯 Confusion Matrix (Final Model Evaluation)
+
+> **📌 Note:** This section shows the **final model's confusion matrix** on the test set, breaking down all predictions into True Positives, True Negatives, False Positives, and False Negatives. This provides detailed error analysis to understand where the model makes mistakes.
 
 ![Confusion Matrix](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/phase4_balanced_training_v2/confusion_matrix.png)
 
@@ -799,7 +714,9 @@ Why This Is Acceptable:
 
 ---
 
-## 📈 Precision-Recall Curve
+## 📈 Precision-Recall Curve (Final Model Evaluation)
+
+> **📌 Note:** This section shows the **final model's Precision-Recall curve** on the test set, illustrating the trade-off between precision and recall at different thresholds. This is different from the **TensorBoard Precision/Recall curves** shown earlier, which tracked how these metrics evolved during training over 74 epochs.
 
 ![Precision-Recall Curve](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/phase4_balanced_training_v2/pr_curve.png)
 
