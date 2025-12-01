@@ -108,7 +108,8 @@ All training metrics were logged in real-time using **TensorBoard**, the industr
 
 #### 📉 Figure 1: Loss Curves (Training vs Validation)
 
-![TensorBoard Loss Curves](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/tensorboard_screenshots/loss_curves.png)
+
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/tensorboard_screenshots/loss_curves.png)
 
 **Analysis:**
 - **Training Loss (Blue):** Decreased from 0.3387 → 0.0078 (97.7% reduction)
