@@ -129,7 +129,9 @@ All training metrics were logged in real-time using **TensorBoard**, the industr
 
 #### 📈 Figure 2: Accuracy Curves (Training vs Validation)
 
-![TensorBoard Accuracy Curves](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/tensorboard_screenshots/tensorboard_accuracy_curves.png)
+
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/tensorboard_screenshots/tensorboard_accuracy_curves.png)
+
 
 **Analysis:**
 - **Training Accuracy (Blue):** Improved from 85.49% → 99.98% (+14.49%)
@@ -149,7 +151,8 @@ All training metrics were logged in real-time using **TensorBoard**, the industr
 
 #### 📊 Figure 3: ROC-AUC Curves (Training vs Validation)
 
-![TensorBoard AUC Curves](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/tensorboard_screenshots/auc_curves.png)
+
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/tensorboard_screenshots/auc_curves.png)
 
 **Analysis:**
 - **Training AUC (Blue):** Improved from 93.76% → 99.84% (+6.08%)
@@ -168,7 +171,8 @@ All training metrics were logged in real-time using **TensorBoard**, the industr
 
 #### 🎯 Figure 4: Precision Curves (Training vs Validation)
 
-![TensorBoard Precision Curves](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/tensorboard_screenshots/precision_curves.png)
+
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/tensorboard_screenshots/precision_curves.png)
 
 **Analysis:**
 - **Training Precision (Blue):** Improved from 71.84% → 99.98%
@@ -186,7 +190,9 @@ All training metrics were logged in real-time using **TensorBoard**, the industr
 
 #### 🔍 Figure 5: Recall Curves (Training vs Validation)
 
-![TensorBoard Recall Curves](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/tensorboard_screenshots/recall_curves.png)
+
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/tensorboard_screenshots/recall_curves.png)
+
 
 **Analysis:**
 - **Training Recall (Blue):** Improved from 91.43% → 99.99%
@@ -204,7 +210,9 @@ All training metrics were logged in real-time using **TensorBoard**, the industr
 
 #### ⭐ Figure 6: F1 Score Curves (Training vs Validation)
 
-![TensorBoard F1 Curves](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/tensorboard_screenshots/f1_curves.png)
+
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/tensorboard_screenshots/f1_curves.png)
+
 
 **Analysis:**
 - **Training F1 (Blue):** Improved from 80.48% → 99.98%
@@ -222,7 +230,9 @@ All training metrics were logged in real-time using **TensorBoard**, the industr
 
 #### 📐 Figure 7: Learning Rate Schedule
 
-![TensorBoard Learning Rate](https://raw.githubusercontent.com/nikhilc523/mobile-vision-training/main/docs/wiki_assets/tensorboard_screenshots/learning_rate.png)
+
+![](https://github.com/nikhilc523/mobile-vision-training/blob/main/docs/wiki_assets/tensorboard_screenshots/learning_rate.png)
+
 
 **Analysis:**
 - **Initial LR:** 0.001 (epochs 1-15)
