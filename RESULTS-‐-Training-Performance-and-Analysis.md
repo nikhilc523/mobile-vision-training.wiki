@@ -1076,71 +1076,6 @@ history = model.fit(
 
 ---
 
-## ⚡ Computational Performance
-
-### Training Performance
-
-```
-Hardware:
-├── CPU: Apple M1 (8 cores)
-├── RAM: 16 GB
-├── GPU: None (CPU-only training)
-└── OS: macOS
-
-Training Time:
-├── Total Epochs: 74
-├── Time per Epoch: ~36 seconds
-├── Total Training Time: 44 minutes 24 seconds
-├── Early Stopping: Epoch 74 (patience=15)
-└── Best Model: Epoch 59 (val_f1=0.9929)
-
-Training Speed:
-├── Samples per Second: 416
-├── Batches per Epoch: 375 (12,000 samples / 32 batch size)
-├── Time per Batch: 96 ms
-└── GPU Speedup Potential: 3-5× faster with GPU
-```
-
-### Inference Performance
-
-```
-Mobile Device (Android):
-├── Device: Samsung Galaxy S21
-├── Processor: Snapdragon 888
-├── Model Format: TFLite (FP32)
-├── Model Size: 368 KB
-├── Inference Time: 8.2 ms per window
-├── FPS: 122 windows/second
-└── Real-time: ✅ Yes (30 FPS video = 3 windows/frame)
-
-Desktop (Python):
-├── CPU: Apple M1
-├── Model Format: Keras (.h5)
-├── Inference Time: 3.1 ms per window
-├── FPS: 322 windows/second
-└── Batch Inference: 1,000 windows in 2.8 seconds
-```
-
-### Memory Usage
-
-```
-Training:
-├── Model Parameters: 42,625
-├── Model Size (RAM): 2.1 MB
-├── Training Data (RAM): 180 MB (15,000 × 30 × 34 × 4 bytes)
-├── Gradients (RAM): 4.2 MB
-├── Total RAM Usage: ~200 MB
-└── Peak RAM: 1.2 GB (including TensorFlow overhead)
-
-Inference:
-├── Model Size (Disk): 368 KB (.h5) / 184 KB (TFLite)
-├── Model Size (RAM): 2.1 MB
-├── Input Buffer: 4.1 KB (30 × 34 × 4 bytes)
-├── Output Buffer: 4 bytes (1 float32)
-└── Total RAM: ~2.5 MB (mobile-friendly)
-```
-
----
 
 ## 💡 Key Insights and Learnings
 
@@ -1575,17 +1510,8 @@ All training graphs and plots are available in:
 | ROC-AUC | 99.84% | 🥇 Best |
 | Test Accuracy | 100% (15/15) | 🥇 Perfect |
 
-### Impact
 
-This fall detection system can:
-- ✅ **Save lives:** Detect 99.92% of falls with <2 second latency
-- ✅ **Reduce false alarms:** Only 1.33% false positive rate
-- ✅ **Enable independence:** Elderly can live alone safely
-- ✅ **Lower costs:** Prevent injuries, reduce hospital stays
-- ✅ **Scale globally:** Mobile-ready, works on any smartphone
 
 ---
-
-**🚀 Ready for deployment! All training results, models, and code are available in the GitHub repository.**
 
 
