@@ -876,14 +876,6 @@ Our testing demonstrates the system is **ready for real-world deployment** with:
 4. **Confidence calibration** - Improve model confidence for edge cases
 5. **Activity recognition** - Distinguish between fall types (forward, backward, sideways)
 
----
-
-## 📚 Additional Resources
-
-- **GitHub Repository:** https://github.com/nikhilc523/mobile-vision-training
-- **Training Results:** [RESULTS.md](https://github.com/nikhilc523/mobile-vision-training/wiki/RESULTS)
-- **Dataset Information:** [DATA.md](https://github.com/nikhilc523/mobile-vision-training/wiki/DATA)
-- **Project README:** [README.md](https://github.com/nikhilc523/mobile-vision-training/blob/main/README.md)
 
 ---
 
@@ -891,7 +883,7 @@ Our testing demonstrates the system is **ready for real-world deployment** with:
 
 All test videos are available in our Google Drive:
 
-- **Test Videos Folder:** [Download Test Videos](https://drive.google.com/drive/folders/YOUR_TEST_FOLDER_ID)
+- **Test Videos Folder:** [Download Test Videos](https://drive.google.com/drive/u/0/folders/1GpUDUwpp-nlr8aeptb2PmYE4ULToMX_9)
 - **Size:** 706 MB
 - **Format:** MP4 (720p to 1080p, 24-30 FPS)
 
@@ -921,8 +913,3 @@ python -m ml.export.analyze_fall_detailed data/test/nihafast.mp4
 ```
 
 ---
-
-**Last Updated:** December 2024
-**Test Date:** November-December 2024
-**Team:** Nikhil Chowdary, Kushal, Nandini, Niharika
-**Contact:** nikhilc523@users.noreply.github.com
