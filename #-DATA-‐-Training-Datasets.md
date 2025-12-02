@@ -138,7 +138,7 @@ Storage: 7.4 GB
 
 ### Download Links
 
-- **Google Drive:** [Download URFD](https://drive.google.com/drive/folders/YOUR_URFD_FOLDER_ID)
+- **Google Drive:** [Download URFD](https://drive.google.com/drive/u/0/folders/1ymElQro04pJ2EkZOu3vnYv3ChCoUvgy3)
 - **Original Source:** http://fenix.univ.rzeszow.pl/~mkepski/ds/uf.html
 
 ---
@@ -260,7 +260,7 @@ Storage: 16 GB
 
 ### Download Links
 
-- **Google Drive:** [Download Le2i](https://drive.google.com/drive/folders/YOUR_LE2I_FOLDER_ID)
+- **Google Drive:** [Download Le2i](https://drive.google.com/drive/u/0/folders/1CAdZP0K3X6TQrlFTqJ4Zh6hdFk5v84bg)
 - **Original Source:** http://le2i.cnrs.fr/Fall-detection-Dataset?lang=fr
 
 ---
@@ -357,7 +357,7 @@ Storage: 281 MB
 
 ### Download Links
 
-- **Google Drive:** [Download UCF101 Subset](https://drive.google.com/drive/folders/YOUR_UCF101_FOLDER_ID)
+- **Google Drive:** [Download UCF101 Subset](https://drive.google.com/drive/u/0/folders/1_mxCJyx-oVFA86BEAZ7fbaMmfMf7-hrA)
 - **Original Source:** https://www.crcv.ucf.edu/data/UCF101.php
 
 ---
@@ -432,7 +432,7 @@ Non-Falls: 6/6 (100%)
 
 ### Download Links
 
-- **Google Drive:** [Download Test Videos](https://drive.google.com/drive/folders/YOUR_TEST_FOLDER_ID)
+- **Google Drive:** [Download Test Videos](https://drive.google.com/drive/u/0/folders/1GpUDUwpp-nlr8aeptb2PmYE4ULToMX_9)
 
 ---
 
@@ -1121,18 +1121,5 @@ If you use these datasets, please cite:
 }
 ```
 
----
-
-## 📚 Additional Resources
-
-- **GitHub Repository:** https://github.com/nikhilc523/mobile-vision-training
-- **Project README:** [README.md](https://github.com/nikhilc523/mobile-vision-training/blob/main/README.md)
-- **Weekly Reports:** [docs/weekly_reports/](https://github.com/nikhilc523/mobile-vision-training/tree/main/docs/weekly_reports)
-- **Dataset Notes:** [data/raw/README.md](https://github.com/nikhilc523/mobile-vision-training/blob/main/data/raw/README.md)
-
----
-
-**Last Updated:** December 2024
-**Contact:** Nikhil Chowdary - nikhilc523@users.noreply.github.com
 
 
